@@ -93,9 +93,6 @@ export default function AppHeader({ title = 'Расписание', to = '/login
               >
                 <span className="flex min-w-0 flex-col leading-tight">
                   <b className="text-xl font-black tracking-tight text-ink">{title}</b>
-                  <i className="truncate text-[13px] font-semibold text-muted not-italic">
-                    Школа креативных индустрий
-                  </i>
                 </span>
               </Link>
 
