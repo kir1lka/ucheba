@@ -1,0 +1,95 @@
+MAIN                                                                                                          PAGE 1
+
+                       1    $MOD51
+0000                   2    ORG 0000H
+0000 020030            3        LJMP START           
+                       4    
+0023                   5    ORG 0023H                  
+0023 020061            6        LJMP SERIAL_ISR
+                       7    
+0030                   8    ORG 0030H
+                       9    
+0030                  10    START:
+                      11      
+0030 7850             12        MOV R0, #50H           
+0032 7F08             13        MOV R7, #08H           
+0034 7441             14        MOV A, #41H           
+0036                  15    INIT_RAM:
+0036 F6               16        MOV @R0, A             
+0037 08               17        INC R0                 
+0038 04               18        INC A                  
+0039 DFFB             19        DJNZ R7, INIT_RAM      
+                      20    
+003B C3               21        CLR C                 
+003C 758700           22        MOV PCON, #00H        
+003F 7598C0           23        MOV SCON, #0C0H        
+0042 758920           24        MOV TMOD, #20H         
+0045 758DF4           25        MOV TH1, #0F4H         
+0048 758BF4           26        MOV TL1, #0F4H          
+                      27    
+004B 75A890           28        MOV IE, #90H          
+004E D2BC             29        SETB IP.4              
+0050 D28E             30        SETB TR1              
+                      31    
+0052 7850             32        MOV R0, #50H          
+0054 7F08             33        MOV R7, #08H         
+                      34    
+0056 E6               35        MOV A, @R0            
+0057 A2D0             36        MOV C, PSW.0           
+0059 929B             37        MOV TB8, C             
+005B 08               38        INC R0               
+005C 1F               39        DEC R7                 
+005D F599             40        MOV SBUF, A           
+                      41    
+005F                  42    MAIN_LOOP:
+005F 80FE             43        SJMP MAIN_LOOP         
+                      44    
+0061                  45    SERIAL_ISR:
+0061 309912           46        JNB TI, CHECK_RI       
+0064 C299             47        CLR TI                
+0066 EF               48        MOV A, R7              
+0067 600A             49        JZ TX_DONE           
+                      50    
+0069 E6               51        MOV A, @R0            
+006A A2D0             52        MOV C, PSW.0          
+006C 929B             53        MOV TB8, C            
+006E 08               54        INC R0                 
+006F 1F               55        DEC R7                 
+0070 F599             56        MOV SBUF, A            
+0072 32               57        RETI                  
+                      58    
+MAIN                                                                                                          PAGE 2
+
+0073                  59    TX_DONE:
+0073 C2AC             60        CLR ES                
+0075 32               61        RETI                  
+                      62    
+0076                  63    CHECK_RI:
+0076 C298             64        CLR RI                 
+0078 32               65        RETI
+                      66    
+                      67    END
+
+VERSION 1.2k ASSEMBLY COMPLETE, 0 ERRORS FOUND
+MAIN                                                                                                          PAGE 3
+
+CHECK_RI . . . . . . . . . . . .  C ADDR  0076H  
+ES . . . . . . . . . . . . . . .  B ADDR  00ACH  PREDEFINED  
+IE . . . . . . . . . . . . . . .  D ADDR  00A8H  PREDEFINED  
+INIT_RAM . . . . . . . . . . . .  C ADDR  0036H  
+IP . . . . . . . . . . . . . . .  D ADDR  00B8H  PREDEFINED  
+MAIN_LOOP. . . . . . . . . . . .  C ADDR  005FH  
+PCON . . . . . . . . . . . . . .  D ADDR  0087H  PREDEFINED  
+PSW. . . . . . . . . . . . . . .  D ADDR  00D0H  PREDEFINED  
+RI . . . . . . . . . . . . . . .  B ADDR  0098H  PREDEFINED  
+SBUF . . . . . . . . . . . . . .  D ADDR  0099H  PREDEFINED  
+SCON . . . . . . . . . . . . . .  D ADDR  0098H  PREDEFINED  
+SERIAL_ISR . . . . . . . . . . .  C ADDR  0061H  
+START. . . . . . . . . . . . . .  C ADDR  0030H  
+TB8. . . . . . . . . . . . . . .  B ADDR  009BH  PREDEFINED  
+TH1. . . . . . . . . . . . . . .  D ADDR  008DH  PREDEFINED  
+TI . . . . . . . . . . . . . . .  B ADDR  0099H  PREDEFINED  
+TL1. . . . . . . . . . . . . . .  D ADDR  008BH  PREDEFINED  
+TMOD . . . . . . . . . . . . . .  D ADDR  0089H  PREDEFINED  
+TR1. . . . . . . . . . . . . . .  B ADDR  008EH  PREDEFINED  
+TX_DONE. . . . . . . . . . . . .  C ADDR  0073H  

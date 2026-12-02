@@ -1,0 +1,46 @@
+MAIN                                                                                                          PAGE 1
+
+                       1    $MOD51
+                       2    
+0000                   3    ORG 0000H
+0000 020030            4        LJMP START
+                       5    
+0030                   6    ORG 0030H
+0030                   7    START:
+0030 C290              8        CLR P1.0         
+0032 C291              9        CLR P1.1            
+0034 7580FF           10        MOV P0,#0FFH       
+0037 75A0FF           11        MOV P2,#0FFH       
+003A D2B6             12        SETB P3.6          
+003C D2B7             13        SETB P3.7         
+003E 901000           14        MOV DPTR,#1000H     
+0041 7E04             15        MOV R6,#04H
+0043 7F00             16        MOV R7,#00H
+0045                  17    RAM_LOOP:
+0045 74FF             18        MOV A,#0FFH        
+0047 F0               19        MOVX @DPTR,A       
+0048 E0               20        MOVX A,@DPTR      
+0049 64FF             21        XRL A,#0FFH       
+004B 7009             22        JNZ RAM_ERROR      
+004D A3               23        INC DPTR           
+004E DFF5             24        DJNZ R7,RAM_LOOP   
+0050 DEF3             25        DJNZ R6,RAM_LOOP   
+0052 D291             26        SETB P1.1          
+0054 8002             27        SJMP RAM_HALT      
+0056                  28    RAM_ERROR:
+0056 D290             29        SETB P1.0          
+0058                  30    RAM_HALT:
+0058 80FE             31        SJMP RAM_HALT        
+                      32    END
+
+VERSION 1.2k ASSEMBLY COMPLETE, 0 ERRORS FOUND
+MAIN                                                                                                          PAGE 2
+
+P0 . . . . . . . . . . . . . . .  D ADDR  0080H  PREDEFINED  
+P1 . . . . . . . . . . . . . . .  D ADDR  0090H  PREDEFINED  
+P2 . . . . . . . . . . . . . . .  D ADDR  00A0H  PREDEFINED  
+P3 . . . . . . . . . . . . . . .  D ADDR  00B0H  PREDEFINED  
+RAM_ERROR. . . . . . . . . . . .  C ADDR  0056H  
+RAM_HALT . . . . . . . . . . . .  C ADDR  0058H  
+RAM_LOOP . . . . . . . . . . . .  C ADDR  0045H  
+START. . . . . . . . . . . . . .  C ADDR  0030H  
