@@ -1,0 +1,67 @@
+<circuit version="1.1.0-SR2" rev="260312" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="0" >
+
+<item itemtype="Package" CircId="Package-30" mainComp="false" Show_id="true" Show_Val="false" Pos="-248,268" rotation="0" hflip="1" vflip="1" label="Package-30" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0" boardPos="-1e+06,-1e+06" circPos="0,0" boardRot="-1e+06" circRot="0" boardHflip="1" boardVflip="1" SubcType="Board" Width="20" Height="24" Name="DS3231_board" Package_File="data/DS3231_board/DS3231_board.package" Background="data/images/ds.png" Logic_Symbol="false" />
+
+<item itemtype="MCU" CircId="DS3231-1" mainComp="false" Show_id="true" Show_Val="true" Pos="-92,0" rotation="0" hflip="1" vflip="1" label="DS3231-1" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0" boardPos="156,-268" circPos="-92,0" boardRot="0" circRot="0" boardHflip="1" boardVflip="1" Auto_Load="false" Logic_Symbol="false" MainMcu="true" />
+
+<item itemtype="Potentiometer" CircId="Potentiometer-10" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="84,16" rotation="0" hflip="1" vflip="1" label="Potentiometer-10" idLabPos="-16,-40" labelrot="0" valLabPos="15,-20" valLabRot="0" boardPos="124,164" circPos="84,16" boardRot="0" circRot="0" boardHflip="1" boardVflip="1" Resistance="10 kΩ" Value_Ohm="0 Ω" Slider="false" Scale="1" />
+
+<item itemtype="Resistor" CircId="Resistor-14" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="0,184" rotation="90" hflip="1" vflip="1" label="Resistor-14" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" boardPos="248,-84" circPos="0,184" boardRot="90" circRot="90" boardHflip="1" boardVflip="1" Resistance="4.7 kΩ" />
+
+<item itemtype="Resistor" CircId="Resistor-16" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-108,180" rotation="90" hflip="1" vflip="1" label="Resistor-16" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" boardPos="140,-88" circPos="-108,180" boardRot="90" circRot="90" boardHflip="1" boardVflip="1" Resistance="4.7 kΩ" />
+
+<item itemtype="Tunnel" CircId="Tunnel-20" mainComp="false" Show_id="false" Show_Val="false" Pos="40,80" rotation="0" hflip="1" vflip="1" label="Tunnel-20" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" boardPos="288,-188" circPos="40,80" boardRot="0" circRot="0" boardHflip="1" boardVflip="1" Name="32K" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-21" mainComp="false" Show_id="false" Show_Val="false" Pos="-132,80" rotation="0" hflip="1" vflip="1" label="Tunnel-21" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" boardPos="116,-188" circPos="-132,80" boardRot="0" circRot="0" boardHflip="1" boardVflip="1" Name="SQW" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-22" mainComp="false" Show_id="false" Show_Val="false" Pos="-132,32" rotation="0" hflip="1" vflip="1" label="Tunnel-22" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" boardPos="116,-236" circPos="-132,32" boardRot="0" circRot="0" boardHflip="1" boardVflip="1" Name="SCL" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-23" mainComp="false" Show_id="false" Show_Val="false" Pos="-128,16" rotation="0" hflip="1" vflip="1" label="Tunnel-23" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" boardPos="120,-252" circPos="-128,16" boardRot="0" circRot="0" boardHflip="1" boardVflip="1" Name="SDA" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-24" mainComp="false" Show_id="false" Show_Val="false" Pos="116,64" rotation="0" hflip="1" vflip="1" label="Tunnel-24" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" boardPos="364,-204" circPos="116,64" boardRot="0" circRot="0" boardHflip="1" boardVflip="1" Name="VCC" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-25" mainComp="false" Show_id="false" Show_Val="false" Pos="56,-12" rotation="0" hflip="1" vflip="1" label="Tunnel-25" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" boardPos="304,-280" circPos="56,-12" boardRot="0" circRot="0" boardHflip="1" boardVflip="1" Name="GND" IsBus="false" />
+
+<item itemtype="Clock" CircId="Clock-9" mainComp="false" Show_id="false" Show_Val="false" Pos="28,16" rotation="180" hflip="1" vflip="1" label="Clock-9" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" boardPos="276,-252" circPos="28,16" boardRot="180" circRot="180" boardHflip="1" boardVflip="1" Out="true" Running="true" Voltage="5 V" Freq="65536 Hz" Always_On="true" />
+
+<item itemtype="Node" CircId="Node-26" mainComp="false" boardPos="-1e+06,-1e+06" circPos="0,0" boardRot="-1e+06" circRot="0" boardHflip="1" boardVflip="1" Pos="116,32" />
+
+<item itemtype="Node" CircId="Node-27" mainComp="false" boardPos="-1e+06,-1e+06" circPos="0,0" boardRot="-1e+06" circRot="0" boardHflip="1" boardVflip="1" Pos="-56,200" />
+
+<item itemtype="Node" CircId="Node-28" mainComp="false" boardPos="-1e+06,-1e+06" circPos="0,0" boardRot="-1e+06" circRot="0" boardHflip="1" boardVflip="1" Pos="-108,80" />
+
+<item itemtype="Node" CircId="Node-29" mainComp="false" boardPos="-1e+06,-1e+06" circPos="0,0" boardRot="-1e+06" circRot="0" boardHflip="1" boardVflip="1" Pos="0,56" />
+
+<item itemtype="Connector" uid="Connector-43" startpinid="Potentiometer-10-PinM" endpinid="DS3231-1-PORTATEMP" pointList="84,32,-4,32" />
+
+<item itemtype="Connector" uid="Connector-15" startpinid="Clock-9-outnod" endpinid="DS3231-1-PORTACLK" pointList="12,16,-4,16" />
+
+<item itemtype="Connector" uid="Connector-55" startpinid="Tunnel-22-pin" endpinid="DS3231-1-PORTASCL" pointList="-132,32,-100,32" />
+
+<item itemtype="Connector" uid="Connector-56" startpinid="Tunnel-23-pin" endpinid="DS3231-1-PORTASDA" pointList="-128,16,-100,16" />
+
+<item itemtype="Connector" uid="Connector-58" startpinid="Tunnel-25-pin" endpinid="Potentiometer-10-PinA" pointList="56,-12,56,16,68,16" />
+
+<item itemtype="Connector" uid="Connector-60" startpinid="Node-26-1" endpinid="Node-27-1" pointList="116,32,116,224,-56,224,-56,200" />
+
+<item itemtype="Connector" uid="Connector-61" startpinid="Tunnel-24-pin" endpinid="Node-26-0" pointList="116,64,116,32" />
+
+<item itemtype="Connector" uid="Connector-62" startpinid="Node-26-2" endpinid="Potentiometer-10-PinB" pointList="116,32,116,16,100,16" />
+
+<item itemtype="Connector" uid="Connector-63" startpinid="Resistor-16-rPin" endpinid="Node-27-0" pointList="-108,196,-108,200,-56,200" />
+
+<item itemtype="Connector" uid="Connector-64" startpinid="Node-27-2" endpinid="Resistor-14-rPin" pointList="-56,200,0,200" />
+
+<item itemtype="Connector" uid="Connector-65" startpinid="Tunnel-21-pin" endpinid="Node-28-1" pointList="-132,80,-108,80" />
+
+<item itemtype="Connector" uid="Connector-66" startpinid="Resistor-16-lPin" endpinid="Node-28-0" pointList="-108,164,-108,80" />
+
+<item itemtype="Connector" uid="Connector-67" startpinid="Node-28-2" endpinid="DS3231-1-PORTASQW" pointList="-108,80,-108,48,-100,48" />
+
+<item itemtype="Connector" uid="Connector-68" startpinid="Tunnel-20-pin" endpinid="Node-29-1" pointList="40,80,40,56,0,56" />
+
+<item itemtype="Connector" uid="Connector-69" startpinid="Resistor-14-lPin" endpinid="Node-29-0" pointList="0,168,0,56" />
+
+<item itemtype="Connector" uid="Connector-70" startpinid="Node-29-2" endpinid="DS3231-1-PORTAK32" pointList="0,56,0,48,-4,48" />
+
+</circuit>

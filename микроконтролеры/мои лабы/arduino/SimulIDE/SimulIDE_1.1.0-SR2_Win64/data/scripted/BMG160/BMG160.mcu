@@ -1,0 +1,3 @@
+<iou name="BMG160" core="scripted" script="BMG160.as">
+<ioport name="PORTA" pins="GX,GY,GZ,VCC,GND,SCL,SDA" />
+</iou>

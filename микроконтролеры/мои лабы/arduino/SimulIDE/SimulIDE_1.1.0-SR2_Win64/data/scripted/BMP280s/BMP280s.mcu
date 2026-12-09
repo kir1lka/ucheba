@@ -1,0 +1,4 @@
+<!DOCTYPE SimulIDE>
+<iou name="BMP280s" core="scripted" script="BMP280s.as">
+    <ioport name="PORTA" pins="SDA,SCL,VP,VT" />
+</iou>

@@ -1,0 +1,35 @@
+<!DOCTYPE SimulIDE>
+<itemlib>
+    <itemset category="Custom Boards" type="Subcircuit">
+        <item name="TTP229_board"
+              package="TTP229_board/TTP229_board.package"
+              subcircuit="TTP229_board/TTP229_board.sim1"/>
+
+	<item name="IR_Remote"
+      package="IR_Remote/IR_Remote.package"
+      subcircuit="IR_Remote/IR_Remote.sim1"/>
+
+	<item name="RC522_board" package="RC522_board/RC522_board.package" subcircuit="RC522_board/RC522_board.sim1"/>
+
+	<item name="BMP180_board" package="BMP180_board/BMP180_board.package" subcircuit="BMP180_board/BMP180_board.sim1"/>
+
+	<item name="MPU6050_board"
+      package="MPU6050_board/MPU6050_board.package"
+      subcircuit="MPU6050_board/MPU6050_board.sim1"/>
+
+	<item name="BMP280_board" package="BMP280_board/BMP280_board.package" subcircuit="BMP280_board/BMP280_board.sim1"/>
+
+	<item name="HC05_board" package="HC05_board/HC05_board.package" subcircuit="HC05_board/HC05_board.sim1"/>
+
+	<item name="MicroSD_board" package="MicroSD_board/MicroSD_board.package" subcircuit="MicroSD_board/MicroSD_board.sim1"/>
+
+	<item name="DS3231_board" package="DS3231_board/DS3231_board.package" subcircuit="DS3231_board/DS3231_board.sim1"/>
+
+	<item name="LCD1602_board"
+      package="LCD1602_board/LCD1602_board.package"
+      subcircuit="LCD1602_board/LCD1602_board.sim1"/>
+
+	<item name="BMX055_board" package="BMX055_board/BMX055_board.package" subcircuit="BMX055_board/BMX055_board.sim1"/>
+
+    </itemset>
+</itemlib>

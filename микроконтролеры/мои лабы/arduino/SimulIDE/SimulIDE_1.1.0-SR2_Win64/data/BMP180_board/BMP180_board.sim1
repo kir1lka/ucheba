@@ -1,0 +1,43 @@
+<circuit version="1.1.0-SR2" rev="260312" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="0" >
+
+<item itemtype="Package" CircId="Package-21" mainComp="false" Show_id="true" Show_Val="false" Pos="-268,204" rotation="0" hflip="1" vflip="1" label="Package-21" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0" boardPos="-1e+06,-1e+06" circPos="0,0" boardRot="-1e+06" circRot="0" boardHflip="1" boardVflip="1" SubcType="Board" Width="20" Height="18" Name="BMP180_board" Package_File="data/BMP180_board/BMP180_board.package" Background="data/images/BMP.png" Logic_Symbol="false" />
+
+<item itemtype="MCU" CircId="BMP180s-1" mainComp="false" Show_id="true" Show_Val="true" Pos="-152,52" rotation="0" hflip="1" vflip="1" label="BMP180s-1" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0" boardPos="116,-152" circPos="-152,52" boardRot="0" circRot="0" boardHflip="1" boardVflip="1" MainMcu="true" />
+
+<item itemtype="Potentiometer" CircId="Potentiometer-17" mainComp="true" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="8,44" rotation="0" hflip="1" vflip="1" label="Potentiometer-17" idLabPos="-16,-40" labelrot="0" valLabPos="15,-20" valLabRot="0" boardPos="116,116" circPos="8,44" boardRot="0" circRot="0" boardHflip="1" boardVflip="1" Resistance="10 kΩ" Value_Ohm="8000 Ω" Slider="false" Scale="1" />
+
+<item itemtype="Potentiometer" CircId="Potentiometer-18" mainComp="true" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="0,104" rotation="0" hflip="1" vflip="1" label="Potentiometer-18" idLabPos="-16,-40" labelrot="0" valLabPos="15,-20" valLabRot="0" boardPos="44,116" circPos="0,104" boardRot="0" circRot="0" boardHflip="1" boardVflip="1" Resistance="10 kΩ" Value_Ohm="8610 Ω" Slider="false" Scale="1" />
+
+<item itemtype="Tunnel" CircId="Tunnel-22" mainComp="false" Show_id="false" Show_Val="false" Pos="-188,84" rotation="0" hflip="1" vflip="1" label="Tunnel-22" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" boardPos="80,-120" circPos="-188,84" boardRot="0" circRot="0" boardHflip="1" boardVflip="1" Name="SCL" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-23" mainComp="false" Show_id="false" Show_Val="false" Pos="-188,68" rotation="0" hflip="1" vflip="1" label="Tunnel-23" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" boardPos="80,-136" circPos="-188,68" boardRot="0" circRot="0" boardHflip="1" boardVflip="1" Name="SDA" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-24" mainComp="false" Show_id="false" Show_Val="false" Pos="20,184" rotation="0" hflip="1" vflip="1" label="Tunnel-24" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" boardPos="288,-20" circPos="20,184" boardRot="0" circRot="0" boardHflip="1" boardVflip="1" Name="GND" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-25" mainComp="false" Show_id="false" Show_Val="false" Pos="-52,0" rotation="0" hflip="1" vflip="1" label="Tunnel-25" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" boardPos="216,-204" circPos="-52,0" boardRot="0" circRot="0" boardHflip="1" boardVflip="1" Name="VCC" IsBus="false" />
+
+<item itemtype="Node" CircId="Node-26" mainComp="false" boardPos="-1e+06,-1e+06" circPos="0,0" boardRot="-1e+06" circRot="0" boardHflip="1" boardVflip="1" Pos="-52,44" />
+
+<item itemtype="Node" CircId="Node-27" mainComp="false" boardPos="-1e+06,-1e+06" circPos="0,0" boardRot="-1e+06" circRot="0" boardHflip="1" boardVflip="1" Pos="40,104" />
+
+<item itemtype="Connector" uid="Connector-31" startpinid="Potentiometer-17-PinM" endpinid="BMP180s-1-PORTAVP" pointList="8,60,8,68,-64,68" />
+
+<item itemtype="Connector" uid="Connector-34" startpinid="Potentiometer-18-PinM" endpinid="BMP180s-1-PORTAVT" pointList="0,120,-64,120,-64,84" />
+
+<item itemtype="Connector" uid="Connector-50" startpinid="Potentiometer-18-PinA" endpinid="Node-26-1" pointList="-16,104,-52,104,-52,44" />
+
+<item itemtype="Connector" uid="Connector-51" startpinid="Tunnel-25-pin" endpinid="Node-26-0" pointList="-52,0,-52,44" />
+
+<item itemtype="Connector" uid="Connector-52" startpinid="Node-26-2" endpinid="Potentiometer-17-PinA" pointList="-52,44,-8,44" />
+
+<item itemtype="Connector" uid="Connector-53" startpinid="Tunnel-24-pin" endpinid="Node-27-1" pointList="20,184,20,180,40,180,40,104" />
+
+<item itemtype="Connector" uid="Connector-54" startpinid="Potentiometer-18-PinB" endpinid="Node-27-0" pointList="16,104,40,104" />
+
+<item itemtype="Connector" uid="Connector-55" startpinid="Node-27-2" endpinid="Potentiometer-17-PinB" pointList="40,104,68,104,68,44,24,44" />
+
+<item itemtype="Connector" uid="Connector-56" startpinid="Tunnel-23-pin" endpinid="BMP180s-1-PORTASDA" pointList="-188,68,-160,68" />
+
+<item itemtype="Connector" uid="Connector-57" startpinid="Tunnel-22-pin" endpinid="BMP180s-1-PORTASCL" pointList="-188,84,-160,84" />
+
+</circuit>

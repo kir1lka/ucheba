@@ -1,0 +1,24 @@
+<!DOCTYPE SimulIDE>
+
+<!-- MPU2650S - DEFRAN -->
+
+<packageB name="Package" width="7" height="9" background="" type="None" logic_symbol="true">
+
+    <pin type="" xpos="-8" ypos="8"  angle="180" length="8" id="AX"   label="AX" />
+    <pin type="" xpos="-8" ypos="16" angle="180" length="8" id="AY"   label="AY" />
+    <pin type="" xpos="-8" ypos="24" angle="180" length="8" id="AZ"   label="AZ" />
+    <pin type="" xpos="-8" ypos="32" angle="180" length="8" id="GX"   label="GX" />
+    <pin type="" xpos="-8" ypos="40" angle="180" length="8" id="GY"   label="GY" />
+    <pin type="" xpos="-8" ypos="48" angle="180" length="8" id="GZ"   label="GZ" />
+    <pin type="" xpos="-8" ypos="56" angle="180" length="8" id="TEMP" label="TEMP" />
+
+    <pin type="" xpos="64" ypos="8"  angle="0" length="8" id="VCC" label="VCC" />
+    <pin type="" xpos="64" ypos="16" angle="0" length="8" id="GND" label="GND" />
+    <pin type="" xpos="64" ypos="24" angle="0" length="8" id="SCL" label="SCL" />
+    <pin type="" xpos="64" ypos="32" angle="0" length="8" id="SDA" label="SDA" />
+    <pin type="" xpos="64" ypos="40" angle="0" length="8" id="XDA" label="XDA" />
+    <pin type="" xpos="64" ypos="48" angle="0" length="8" id="XCL" label="XCL" />
+    <pin type="" xpos="64" ypos="56" angle="0" length="8" id="AD0" label="AD0" />
+    <pin type="" xpos="64" ypos="64" angle="0" length="8" id="INT" label="INT" />
+
+</packageB>

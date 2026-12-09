@@ -1,0 +1,8 @@
+
+<!DOCTYPE SimulIDE>
+
+<iou name="HC05" core="scripted" script="HC05.as">
+
+    <ioport name="PORTA" pins="RXD,TXD,R,T,KEY,STATE" />
+
+</iou>

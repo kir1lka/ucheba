@@ -1,0 +1,41 @@
+<!DOCTYPE SimulIDE>
+
+<itemlib>
+
+    <itemset category="Scripted" type="MCU">
+
+        <item name="DAC" package="scripted/DAC/dac" data="scripted/DAC/dac"></item>
+
+        <item name="Signal" package="scripted/signal/signal" data="scripted/signal/signal"></item>
+
+        <item name="PCA9538" package="scripted/PCA9538/pca9538" data="scripted/PCA9538/pca9538"></item>
+
+        <item name="TTP229" package="scripted/TTP229/ttp229" data="scripted/TTP229/ttp229"></item>
+
+	<item name="VS1838B" package="scripted/VS1838B/vs1838b" data="scripted/VS1838B/vs1838b"></item>
+
+	<item name="RC522" package="scripted/RC522/rc522" data="scripted/RC522/rc522"></item>
+
+	<item name="BMP180s" package="scripted/BMP180s/BMP180s" data="scripted/BMP180s/BMP180s"></item>
+
+	<item name="MPU6050s" package="scripted/mpu6050s/mpu6050s" data="scripted/mpu6050s/mpu6050s"></item>
+
+	<item name="BMP280s" package="scripted/BMP280s/BMP280s" data="scripted/BMP280s/BMP280s"></item>
+
+	<item name="HC05" package="scripted/HC05/HC05" data="scripted/HC05/HC05"></item>
+
+	<item name="MicroSD" package="scripted/MicroSD/MicroSD" data="scripted/MicroSD/MicroSD"></item>
+
+	<item name="DS3231" package="scripted/DS3231/DS3231" data="scripted/DS3231/DS3231"></item>
+
+	<item name="PCF8574AT" package="scripted/PCF8574AT/pcf8574at" data="scripted/PCF8574AT/pcf8574at"></item>
+
+	<item name="BMA280" package="scripted/BMA280/BMA280" data="scripted/BMA280/BMA280"></item>
+
+	<item name="BMG160" package="scripted/BMG160/BMG160" data="scripted/BMG160/BMG160"></item>
+
+	<item name="BMM150" package="scripted/BMM150/BMM150" data="scripted/BMM150/BMM150"></item>
+
+    </itemset>
+
+</itemlib>

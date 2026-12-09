@@ -1,0 +1,5 @@
+<!DOCTYPE SimulIDE>
+<iou name="RC522" core="scripted" script="rc522_core.as">
+ <ioport name="PORTA" pins="SS,SCK,MOSI,MISO,RST,IRQ,VCC,GND" />
+ <ioport name="PORTB" pins="K1,K2,K3" />
+</iou>

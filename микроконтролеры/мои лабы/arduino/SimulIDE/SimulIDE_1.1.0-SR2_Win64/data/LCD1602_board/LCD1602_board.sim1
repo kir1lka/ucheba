@@ -1,0 +1,183 @@
+<circuit version="1.1.0-SR2" rev="260312" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="0" >
+
+<item itemtype="Package" CircId="Package-183" mainComp="false" Show_id="true" Show_Val="false" Pos="64,156" rotation="0" hflip="1" vflip="1" label="Package-183" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0" boardPos="-1e+06,-1e+06" circPos="0,0" boardRot="-1e+06" circRot="0" boardHflip="1" boardVflip="1" SubcType="Board" Width="32" Height="18" Name="LCD1602_board" Package_File="data/LCD1602_board/LCD1602_board.package" Background="data/images/lcd.png" Logic_Symbol="false" />
+
+<item itemtype="MCU" CircId="PCF8574AT-1" mainComp="false" Show_id="true" Show_Val="true" Pos="-104,-12" rotation="0" hflip="1" vflip="1" label="PCF8574AT-1" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0" boardPos="-168,-168" circPos="-104,-12" boardRot="0" circRot="0" boardHflip="1" boardVflip="1" Logic_Symbol="false" MainMcu="true" />
+
+<item itemtype="Resistor" CircId="Resistor-6" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="120,-168" rotation="90" hflip="1" vflip="1" label="Resistor-6" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" boardPos="56,-324" circPos="120,-168" boardRot="90" circRot="90" boardHflip="1" boardVflip="1" Resistance="4.7 kΩ" />
+
+<item itemtype="Resistor" CircId="Resistor-7" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="144,-168" rotation="90" hflip="1" vflip="1" label="Resistor-7" idLabPos="-16,-24" labelrot="0" valLabPos="-12.1357,10.4164" valLabRot="0" boardPos="80,-324" circPos="144,-168" boardRot="90" circRot="90" boardHflip="1" boardVflip="1" Resistance="4.7 kΩ" />
+
+<item itemtype="Resistor" CircId="Resistor-110" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-144,20" rotation="0" hflip="1" vflip="1" label="Resistor-110" idLabPos="-16,-24" labelrot="0" valLabPos="-10.5209,-16.228" valLabRot="0" boardPos="-208,-136" circPos="-144,20" boardRot="0" circRot="0" boardHflip="1" boardVflip="1" Resistance="4.7 kΩ" />
+
+<item itemtype="Resistor" CircId="Resistor-98" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-144,36" rotation="0" hflip="1" vflip="1" label="Resistor-98" idLabPos="-16,-24" labelrot="0" valLabPos="-9.71348,-10.9799" valLabRot="0" boardPos="-208,-120" circPos="-144,36" boardRot="0" circRot="0" boardHflip="1" boardVflip="1" Resistance="4.7 kΩ" />
+
+<item itemtype="Resistor" CircId="Resistor-94" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-144,28" rotation="0" hflip="1" vflip="1" label="Resistor-94" idLabPos="-16,-24" labelrot="0" valLabPos="-11.3283,-18.2466" valLabRot="0" boardPos="-208,-128" circPos="-144,28" boardRot="0" circRot="0" boardHflip="1" boardVflip="1" Resistance="4.7 kΩ" />
+
+<item itemtype="Hd44780" CircId="Hd44780-151" mainComp="true" Show_id="true" Show_Val="false" Pos="-228,-152" rotation="0" hflip="1" vflip="1" label="Hd44780-151" idLabPos="70,-82" labelrot="0" valLabPos="-16,20" valLabRot="0" boardPos="24,100" circPos="-228,-152" boardRot="0" circRot="0" boardHflip="1" boardVflip="1" Rows="2" Cols="16" />
+
+<item itemtype="Resistor" CircId="Resistor-152" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-36,36" rotation="0" hflip="1" vflip="1" label="Resistor-152" idLabPos="-16,-24" labelrot="0" valLabPos="-11.3283,-18.2466" valLabRot="0" boardPos="-100,-120" circPos="-36,36" boardRot="0" circRot="0" boardHflip="1" boardVflip="1" Resistance="4.7 kΩ" />
+
+<item itemtype="Resistor" CircId="Resistor-153" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-36,28" rotation="0" hflip="1" vflip="1" label="Resistor-153" idLabPos="-16,-24" labelrot="0" valLabPos="-10.5209,-16.228" valLabRot="0" boardPos="-100,-128" circPos="-36,28" boardRot="0" circRot="0" boardHflip="1" boardVflip="1" Resistance="4.7 kΩ" />
+
+<item itemtype="Resistor" CircId="Resistor-154" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-36,44" rotation="0" hflip="1" vflip="1" label="Resistor-154" idLabPos="-16,-24" labelrot="0" valLabPos="-9.71348,-10.9799" valLabRot="0" boardPos="-100,-112" circPos="-36,44" boardRot="0" circRot="0" boardHflip="1" boardVflip="1" Resistance="4.7 kΩ" />
+
+<item itemtype="Resistor" CircId="Resistor-155" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-36,52" rotation="0" hflip="1" vflip="1" label="Resistor-155" idLabPos="-16,-24" labelrot="0" valLabPos="-12.1357,10.4164" valLabRot="0" boardPos="-100,-104" circPos="-36,52" boardRot="0" circRot="0" boardHflip="1" boardVflip="1" Resistance="4.7 kΩ" />
+
+<item itemtype="Tunnel" CircId="Tunnel-184" mainComp="false" Show_id="false" Show_Val="false" Pos="120,40" rotation="0" hflip="1" vflip="1" label="Tunnel-184" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" boardPos="56,-116" circPos="120,40" boardRot="0" circRot="0" boardHflip="1" boardVflip="1" Name="SCL" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-185" mainComp="false" Show_id="false" Show_Val="false" Pos="140,-4" rotation="0" hflip="1" vflip="1" label="Tunnel-185" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" boardPos="76,-160" circPos="140,-4" boardRot="0" circRot="0" boardHflip="1" boardVflip="1" Name="SDA" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-186" mainComp="false" Show_id="false" Show_Val="false" Pos="-212,0" rotation="0" hflip="1" vflip="1" label="Tunnel-186" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" boardPos="-276,-156" circPos="-212,0" boardRot="0" circRot="0" boardHflip="1" boardVflip="1" Name="VCC" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-188" mainComp="false" Show_id="false" Show_Val="false" Pos="-152,132" rotation="0" hflip="1" vflip="1" label="Tunnel-188" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" boardPos="-216,-24" circPos="-152,132" boardRot="0" circRot="0" boardHflip="1" boardVflip="1" Name="GND" IsBus="false" />
+
+<item itemtype="Node" CircId="Node-162" mainComp="false" boardPos="-1e+06,-1e+06" circPos="0,0" boardRot="-1e+06" circRot="0" boardHflip="1" boardVflip="1" Pos="-120,4" />
+
+<item itemtype="Node" CircId="Node-163" mainComp="false" boardPos="-1e+06,-1e+06" circPos="0,0" boardRot="-1e+06" circRot="0" boardHflip="1" boardVflip="1" Pos="-120,-4" />
+
+<item itemtype="Node" CircId="Node-164" mainComp="false" boardPos="-1e+06,-1e+06" circPos="0,0" boardRot="-1e+06" circRot="0" boardHflip="1" boardVflip="1" Pos="-120,20" />
+
+<item itemtype="Node" CircId="Node-165" mainComp="false" boardPos="-1e+06,-1e+06" circPos="0,0" boardRot="-1e+06" circRot="0" boardHflip="1" boardVflip="1" Pos="-120,28" />
+
+<item itemtype="Node" CircId="Node-166" mainComp="false" boardPos="-1e+06,-1e+06" circPos="0,0" boardRot="-1e+06" circRot="0" boardHflip="1" boardVflip="1" Pos="-56,28" />
+
+<item itemtype="Node" CircId="Node-167" mainComp="false" boardPos="-1e+06,-1e+06" circPos="0,0" boardRot="-1e+06" circRot="0" boardHflip="1" boardVflip="1" Pos="-60,36" />
+
+<item itemtype="Node" CircId="Node-168" mainComp="false" boardPos="-1e+06,-1e+06" circPos="0,0" boardRot="-1e+06" circRot="0" boardHflip="1" boardVflip="1" Pos="-60,44" />
+
+<item itemtype="Node" CircId="Node-169" mainComp="false" boardPos="-1e+06,-1e+06" circPos="0,0" boardRot="-1e+06" circRot="0" boardHflip="1" boardVflip="1" Pos="-56,52" />
+
+<item itemtype="Node" CircId="Node-172" mainComp="false" boardPos="-1e+06,-1e+06" circPos="0,0" boardRot="-1e+06" circRot="0" boardHflip="1" boardVflip="1" Pos="-176,28" />
+
+<item itemtype="Node" CircId="Node-175" mainComp="false" boardPos="-1e+06,-1e+06" circPos="0,0" boardRot="-1e+06" circRot="0" boardHflip="1" boardVflip="1" Pos="20,44" />
+
+<item itemtype="Node" CircId="Node-176" mainComp="false" boardPos="-1e+06,-1e+06" circPos="0,0" boardRot="-1e+06" circRot="0" boardHflip="1" boardVflip="1" Pos="20,36" />
+
+<item itemtype="Node" CircId="Node-178" mainComp="false" boardPos="-1e+06,-1e+06" circPos="0,0" boardRot="-1e+06" circRot="0" boardHflip="1" boardVflip="1" Pos="-120,36" />
+
+<item itemtype="Node" CircId="Node-180" mainComp="false" boardPos="-1e+06,-1e+06" circPos="0,0" boardRot="-1e+06" circRot="0" boardHflip="1" boardVflip="1" Pos="136,-184" />
+
+<item itemtype="Node" CircId="Node-189" mainComp="false" boardPos="-1e+06,-1e+06" circPos="0,0" boardRot="-1e+06" circRot="0" boardHflip="1" boardVflip="1" Pos="-176,20" />
+
+<item itemtype="Node" CircId="Node-190" mainComp="false" boardPos="-1e+06,-1e+06" circPos="0,0" boardRot="-1e+06" circRot="0" boardHflip="1" boardVflip="1" Pos="-188,0" />
+
+<item itemtype="Node" CircId="Node-191" mainComp="false" boardPos="-1e+06,-1e+06" circPos="0,0" boardRot="-1e+06" circRot="0" boardHflip="1" boardVflip="1" Pos="-100,-40" />
+
+<item itemtype="Node" CircId="Node-192" mainComp="false" boardPos="-1e+06,-1e+06" circPos="0,0" boardRot="-1e+06" circRot="0" boardHflip="1" boardVflip="1" Pos="-200,0" />
+
+<item itemtype="Node" CircId="Node-193" mainComp="false" boardPos="-1e+06,-1e+06" circPos="0,0" boardRot="-1e+06" circRot="0" boardHflip="1" boardVflip="1" Pos="0,52" />
+
+<item itemtype="Node" CircId="Node-195" mainComp="false" boardPos="-1e+06,-1e+06" circPos="0,0" boardRot="-1e+06" circRot="0" boardHflip="1" boardVflip="1" Pos="-48,-40" />
+
+<item itemtype="Node" CircId="Node-197" mainComp="false" boardPos="-1e+06,-1e+06" circPos="0,0" boardRot="-1e+06" circRot="0" boardHflip="1" boardVflip="1" Pos="88,-24" />
+
+<item itemtype="Node" CircId="Node-198" mainComp="false" boardPos="-1e+06,-1e+06" circPos="0,0" boardRot="-1e+06" circRot="0" boardHflip="1" boardVflip="1" Pos="76,-16" />
+
+<item itemtype="Connector" uid="Connector-407" startpinid="PCF8574AT-1-PORTBA0" endpinid="Node-162-1" pointList="-112,4,-120,4" />
+
+<item itemtype="Connector" uid="Connector-409" startpinid="Node-162-2" endpinid="PCF8574AT-1-PORTBA2" pointList="-120,4,-120,12,-112,12" />
+
+<item itemtype="Connector" uid="Connector-410" startpinid="PCF8574AT-1-PORTBA1" endpinid="Node-163-1" pointList="-112,-4,-120,-4" />
+
+<item itemtype="Connector" uid="Connector-412" startpinid="Node-163-2" endpinid="Node-162-0" pointList="-120,-4,-120,4" />
+
+<item itemtype="Connector" uid="Connector-413" startpinid="Node-164-1" endpinid="Hd44780-151-PinRS" pointList="-120,20,-120,-92,-212,-92,-212,-144" />
+
+<item itemtype="Connector" uid="Connector-414" startpinid="Resistor-110-rPin" endpinid="Node-164-0" pointList="-128,20,-120,20" />
+
+<item itemtype="Connector" uid="Connector-415" startpinid="Node-164-2" endpinid="PCF8574AT-1-PORTAP0" pointList="-120,20,-112,20" />
+
+<item itemtype="Connector" uid="Connector-416" startpinid="Node-165-1" endpinid="Hd44780-151-PinRW" pointList="-120,28,-120,-100,-204,-100,-204,-144" />
+
+<item itemtype="Connector" uid="Connector-417" startpinid="Resistor-94-rPin" endpinid="Node-165-0" pointList="-128,28,-120,28" />
+
+<item itemtype="Connector" uid="Connector-418" startpinid="Node-165-2" endpinid="PCF8574AT-1-PORTAP1" pointList="-120,28,-112,28" />
+
+<item itemtype="Connector" uid="Connector-419" startpinid="Node-166-1" endpinid="Hd44780-151-dataPin7" pointList="-56,28,-56,-144,-132,-144" />
+
+<item itemtype="Connector" uid="Connector-420" startpinid="PCF8574AT-1-PORTAP7" endpinid="Node-166-0" pointList="-64,28,-56,28" />
+
+<item itemtype="Connector" uid="Connector-421" startpinid="Node-166-2" endpinid="Resistor-153-lPin" pointList="-56,28,-52,28" />
+
+<item itemtype="Connector" uid="Connector-422" startpinid="Node-167-1" endpinid="Hd44780-151-dataPin6" pointList="-60,36,-60,-124,-140,-124,-140,-144" />
+
+<item itemtype="Connector" uid="Connector-423" startpinid="PCF8574AT-1-PORTAP6" endpinid="Node-167-0" pointList="-64,36,-60,36" />
+
+<item itemtype="Connector" uid="Connector-424" startpinid="Node-167-2" endpinid="Resistor-152-lPin" pointList="-60,36,-52,36" />
+
+<item itemtype="Connector" uid="Connector-425" startpinid="Node-168-1" endpinid="Hd44780-151-dataPin5" pointList="-60,44,-60,-120,-148,-120,-148,-144" />
+
+<item itemtype="Connector" uid="Connector-426" startpinid="PCF8574AT-1-PORTAP5" endpinid="Node-168-0" pointList="-64,44,-60,44" />
+
+<item itemtype="Connector" uid="Connector-427" startpinid="Node-168-2" endpinid="Resistor-154-lPin" pointList="-60,44,-52,44" />
+
+<item itemtype="Connector" uid="Connector-428" startpinid="Node-169-1" endpinid="Hd44780-151-dataPin4" pointList="-56,52,-56,-112,-156,-112,-156,-144" />
+
+<item itemtype="Connector" uid="Connector-429" startpinid="PCF8574AT-1-PORTAP4" endpinid="Node-169-0" pointList="-64,52,-56,52" />
+
+<item itemtype="Connector" uid="Connector-430" startpinid="Node-169-2" endpinid="Resistor-155-lPin" pointList="-56,52,-52,52" />
+
+<item itemtype="Connector" uid="Connector-435" startpinid="Resistor-94-lPin" endpinid="Node-172-1" pointList="-160,28,-176,28" />
+
+<item itemtype="Connector" uid="Connector-442" startpinid="Resistor-154-rPin" endpinid="Node-175-1" pointList="-20,44,20,44" />
+
+<item itemtype="Connector" uid="Connector-445" startpinid="Resistor-152-rPin" endpinid="Node-176-1" pointList="-20,36,20,36" />
+
+<item itemtype="Connector" uid="Connector-446" startpinid="Node-175-2" endpinid="Node-176-0" pointList="20,44,20,36" />
+
+<item itemtype="Connector" uid="Connector-451" startpinid="Node-178-1" endpinid="Hd44780-151-PinEn" pointList="-120,36,-120,-108,-196,-108,-196,-144" />
+
+<item itemtype="Connector" uid="Connector-452" startpinid="Resistor-98-rPin" endpinid="Node-178-0" pointList="-128,36,-120,36" />
+
+<item itemtype="Connector" uid="Connector-453" startpinid="Node-178-2" endpinid="PCF8574AT-1-PORTAP2" pointList="-120,36,-112,36" />
+
+<item itemtype="Connector" uid="Connector-454" startpinid="Node-172-2" endpinid="Resistor-98-lPin" pointList="-176,28,-176,36,-160,36" />
+
+<item itemtype="Connector" uid="Connector-467" startpinid="Resistor-7-lPin" endpinid="Node-180-1" pointList="144,-184,136,-184" />
+
+<item itemtype="Connector" uid="Connector-469" startpinid="Node-180-2" endpinid="Resistor-6-lPin" pointList="136,-184,120,-184" />
+
+<item itemtype="Connector" uid="Connector-478" startpinid="PCF8574AT-1-PORTBGND" endpinid="Tunnel-188-pin" pointList="-112,52,-112,132,-152,132" />
+
+<item itemtype="Connector" uid="Connector-481" startpinid="Resistor-110-lPin" endpinid="Node-189-0" pointList="-160,20,-176,20" />
+
+<item itemtype="Connector" uid="Connector-482" startpinid="Node-189-2" endpinid="Node-172-0" pointList="-176,20,-176,28" />
+
+<item itemtype="Connector" uid="Connector-483" startpinid="Node-190-1" endpinid="Node-191-1" pointList="-188,0,-188,-40,-100,-40" />
+
+<item itemtype="Connector" uid="Connector-485" startpinid="Node-190-2" endpinid="Node-189-1" pointList="-188,0,-176,0,-176,20" />
+
+<item itemtype="Connector" uid="Connector-487" startpinid="Node-191-2" endpinid="Node-163-0" pointList="-100,-40,-120,-40,-120,-4" />
+
+<item itemtype="Connector" uid="Connector-489" startpinid="Node-192-1" endpinid="Node-193-1" pointList="-200,0,-200,92,0,92,0,52" />
+
+<item itemtype="Connector" uid="Connector-490" startpinid="Tunnel-186-pin" endpinid="Node-192-0" pointList="-212,0,-200,0" />
+
+<item itemtype="Connector" uid="Connector-491" startpinid="Node-192-2" endpinid="Node-190-0" pointList="-200,0,-188,0" />
+
+<item itemtype="Connector" uid="Connector-492" startpinid="Resistor-155-rPin" endpinid="Node-193-0" pointList="-20,52,0,52" />
+
+<item itemtype="Connector" uid="Connector-493" startpinid="Node-193-2" endpinid="Node-175-0" pointList="0,52,20,52,20,44" />
+
+<item itemtype="Connector" uid="Connector-494" startpinid="Node-176-2" endpinid="Resistor-153-rPin" pointList="20,36,20,28,-20,28" />
+
+<item itemtype="Connector" uid="Connector-498" startpinid="Node-191-0" endpinid="Node-195-0" pointList="-100,-40,-48,-40" />
+
+<item itemtype="Connector" uid="Connector-499" startpinid="Node-195-2" endpinid="PCF8574AT-1-PORTBVCC" pointList="-48,-40,-48,-4,-64,-4" />
+
+<item itemtype="Connector" uid="Connector-500" startpinid="Node-195-1" endpinid="Node-180-0" pointList="-48,-40,0,-40,0,-200,136,-200,136,-184" />
+
+<item itemtype="Connector" uid="Connector-505" startpinid="Tunnel-185-pin" endpinid="Node-197-1" pointList="140,-4,140,-24,88,-24" />
+
+<item itemtype="Connector" uid="Connector-506" startpinid="PCF8574AT-1-PORTBSDA" endpinid="Node-197-0" pointList="-64,4,-16,4,-16,-24,88,-24" />
+
+<item itemtype="Connector" uid="Connector-507" startpinid="Node-197-2" endpinid="Resistor-7-rPin" pointList="88,-24,88,-88,144,-88,144,-152" />
+
+<item itemtype="Connector" uid="Connector-508" startpinid="Tunnel-184-pin" endpinid="Node-198-1" pointList="120,40,120,16,76,16,76,-16" />
+
+<item itemtype="Connector" uid="Connector-509" startpinid="PCF8574AT-1-PORTBSCL" endpinid="Node-198-0" pointList="-64,12,-4,12,-4,-16,76,-16" />
+
+<item itemtype="Connector" uid="Connector-510" startpinid="Node-198-2" endpinid="Resistor-6-rPin" pointList="76,-16,76,-116,120,-116,120,-152" />
+
+</circuit>

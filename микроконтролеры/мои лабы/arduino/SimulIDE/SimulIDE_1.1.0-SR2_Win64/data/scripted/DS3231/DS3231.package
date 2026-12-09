@@ -1,0 +1,9 @@
+<!DOCTYPE SimulIDE>
+<packageB name="Package" width="10" height="8" background="" logic_symbol="true">
+    <pin type="" xpos="-8" ypos="16" angle="180" length="8" id="SDA" label="SDA" />
+    <pin type="" xpos="-8" ypos="32" angle="180" length="8" id="SCL" label="SCL" />
+    <pin type="" xpos="88" ypos="16" angle="0" length="8" id="CLK" label="CLK" />
+    <pin type="" xpos="88" ypos="32" angle="0" length="8" id="TEMP" label="TEMP" />
+    <pin type="" xpos="-8" ypos="48" angle="180" length="8" id="SQW" label="INT/SQW" />
+    <pin type="" xpos="88" ypos="48" angle="0" length="8" id="K32" label="32K" />
+</packageB>

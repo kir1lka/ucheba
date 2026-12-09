@@ -1,0 +1,4 @@
+<!DOCTYPE SimulIDE>
+<mcu name="DS3231" core="scripted" script="DS3231.as" clkpin="CLK" prog="1024" progword="1">
+    <ioport name="PORTA" pins="SDA,SCL,CLK,TEMP,SQW,K32" />
+</mcu>

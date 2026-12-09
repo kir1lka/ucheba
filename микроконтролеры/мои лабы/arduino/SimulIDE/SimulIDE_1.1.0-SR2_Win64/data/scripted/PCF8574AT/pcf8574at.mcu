@@ -1,0 +1,5 @@
+<!DOCTYPE SimulIDE>
+<iou name="PCF8574AT" core="scripted" script="pcf8574at_core.as">
+ <ioport name="PORTA" pins="P0,P1,P2,P3,P4,P5,P6,P7" />
+ <ioport name="PORTB" pins="A0,A1,A2,SCL,SDA,INT,VCC,GND" />
+</iou>

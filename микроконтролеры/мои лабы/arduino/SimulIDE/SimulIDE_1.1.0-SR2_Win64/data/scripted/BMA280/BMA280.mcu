@@ -1,0 +1,3 @@
+<iou name="BMA280" core="scripted" script="BMA280.as">
+<ioport name="PORTA" pins="AX,AY,AZ,VCC,GND,SCL,SDA" />
+</iou>

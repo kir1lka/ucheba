@@ -1,0 +1,10 @@
+<iou name="mpu2650s"
+     core="scripted"
+     script="mpu2650s.as">
+
+    <ioport name="PORTA"
+            pins="AX,AY,AZ,GX,GY,GZ,TEMP,VCC,GND,SCL,SDA,XDA,XCL,AD0,INT" />
+
+
+
+</iou>

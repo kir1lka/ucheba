@@ -1,0 +1,4 @@
+<!DOCTYPE SimulIDE>
+<iou name="MicroSD" core="scripted" script="MicroSD.as">
+ <ioport name="PORTA" pins="CS,SCK,MOSI,MISO,VCC,GND" />
+</iou>
