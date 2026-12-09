@@ -1,15 +1,9 @@
-// Лабораторная работа № 6 (AVR / Arduino Uno), Вариант 4, уровень на «3»
-// Задание 1: вывести имя, фамилию и группу студента на ЖК-дисплей 1602 по I2C.
-// Группу вывести русскими буквами с использованием функции createChar().
-// Адрес I2C LCD1602 на виртуальном стенде SimulIDE (stend.sim1): 0x3F
-// (Если запускать в онлайн-симуляторе Wokwi, заменить 0x3F на 0x27)
-
 #include <Wire.h>
 #include <LiquidCrystal_I2C.h>
 
 LiquidCrystal_I2C lcd(0x3F, 16, 2);
 
-// Пользовательские русские символы (матрица 5x8 точек) для слова "Группа"
+// Пользовательские русские символы для слова группа
 byte charG[8] = { 0b11111, 0b10000, 0b10000, 0b10000, 0b10000, 0b10000, 0b10000, 0b00000 };
 byte charR[8] = { 0b00000, 0b00000, 0b11110, 0b10001, 0b11110, 0b10000, 0b10000, 0b00000 };
 byte charU[8] = { 0b00000, 0b00000, 0b10001, 0b10001, 0b01111, 0b00001, 0b01110, 0b00000 };
@@ -20,16 +14,16 @@ void setup() {
   lcd.backlight(); // Включение подсветки
 
   // Запись русских букв в память знакогенератора CGRAM (ячейки 0..3)
-  lcd.createChar(0, charG); // 'Г'
-  lcd.createChar(1, charR); // 'р'
-  lcd.createChar(2, charU); // 'у'
-  lcd.createChar(3, charP); // 'п'
+  lcd.createChar(0, charG); 
+  lcd.createChar(1, charR); 
+  lcd.createChar(2, charU);
+  lcd.createChar(3, charP); 
 
-  // Первая строка: фамилия и имя студента
+  // Первая строка
   lcd.setCursor(0, 0);
   lcd.print("Blinov Kirill");
 
-  // Вторая строка: "Группа 12002408" (15 символов)
+  // Вторая строка
   lcd.setCursor(0, 1);
   lcd.write(byte(0)); // Г
   lcd.write(byte(1)); // р
